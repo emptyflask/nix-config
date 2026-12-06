@@ -10,9 +10,9 @@
     nixpkgs,
   }: let
     # To upgrade, from this directory:
-    #   nix run nixpkgs#nix-update -- --flake livesync-cli --version <new>
+    #   nix run nixpkgs#lixPackageSets.latest.nix-update -- --flake livesync-cli --version <new>
     # It rewrites `version`, the src hash and npmDepsHash below in one go.
-    version = "1.0.49";
+    version = "1.0.53";
 
     # The package builder, reused across systems.
     mkLivesyncCli = pkgs: let
@@ -26,13 +26,13 @@
           owner = "vrtmrz";
           repo = "obsidian-livesync";
           tag = version;
-          hash = "sha256-YdnPfCt9I8Rc7QMOOrje/yYUiwJlgArBJp8Adkt8nS8=";
+          hash = "sha256-NBGH8NmEKovJgSWRIH7Of7qf/VkJOOcEh9W27VMaMm0=";
         };
         inherit nodejs;
 
         # ---- npm dependency cache (FOD) --------------------------------------
         # Hash of all npm deps from package-lock.json; nix-update refreshes it.
-        npmDepsHash = "sha256-bhC4HOwfRKScYkXHcYrKsrXp1CTXgvce44Ly7yHohW0=";
+        npmDepsHash = "sha256-teAYnLMgljXRY5rzocfvtkjFeh2ctbdzVytTRDT//0g=";
 
         # Don't run install scripts during `npm ci`: the root devDependencies
         # `edgedriver` and `geckodriver` download browser drivers from the
