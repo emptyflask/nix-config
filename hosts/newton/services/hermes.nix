@@ -144,7 +144,7 @@ in {
 
     settings = {
       memory.provider = "hindsight";
-      model.default = "deepseek/deepseek-v4-flash-0731";
+      model.default = "deepseek/deepseek-v4.1-flash-1017";
       auxiliary.vision = {
         model = "google/gemini-2.5-flash-lite";
         provider = "openrouter";
