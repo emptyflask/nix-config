@@ -21,10 +21,6 @@
     ./filesystems.nix
     # ./nfs.nix
     ./services
-    (import ./scanner.nix {
-      inherit pkgs;
-      user = "jon";
-    })
 
     outputs.nixosModules.arrs
     outputs.nixosModules.printing
