@@ -80,6 +80,7 @@ pi() { _zmx_agent pi "$@" }
 
 rgrep() { grep -iR $1 *; }
 f() { find ./ | grep $1; }
+open() { setsid -f xdg-open "$@" </dev/null >/dev/null 2>&1 }
 
 # Check if we can read given files and source those we can.
 function xsource () {
