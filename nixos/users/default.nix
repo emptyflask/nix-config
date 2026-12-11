@@ -36,6 +36,7 @@
       openssh.authorizedKeys.keys = [
         (builtins.readFile ./keys/id_gaudi.pub)
         (builtins.readFile ./keys/id_kepler.pub)
+        (builtins.readFile ./keys/id_newton.pub)
         (builtins.readFile ./keys/id_raspberrypi.pub)
         (builtins.readFile ./keys/id_sargent.pub)
       ];
