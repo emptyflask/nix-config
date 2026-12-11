@@ -89,6 +89,20 @@ in {
       (acmeProxy "hoogle.kepler.lan" config.services.hoogle.port)
 
       {
+        "kepler.lan".extraConfig = ''
+          handle {
+            header Content-Type text/html
+            respond "<!doctype html>
+            <html lang='en'><body><ul>
+              <li><a href='https://arrs.kepler.lan'>Arrs</a>: media acquisition stack</li>
+              <li><a href='https://audiobookshelf.kepler.lan'>Audiobookshelf</a></li>
+              <li><a href='https://dockhand.kepler.lan'>Dockhand</a></li>
+              <li><a href='https://hoogle.kepler.lan'>Hoogle</a></li>
+              <li><a href='https://immich.kepler.lan'>Immich</a></li>
+              <li><a href='https://jellyfin.kepler.lan'>Jellyfin</a></li>
+            </ul></body></html>" 200
+          }
+        '';
         "arrs.kepler.lan".extraConfig = ''
           handle {
             header Content-Type text/html

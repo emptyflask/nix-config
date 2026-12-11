@@ -371,15 +371,20 @@ in {
   # mkcert only knows to inject its root CA into Firefox profiles found at
   # ~/.mozilla/firefox/*, but configPath above moves the profile to the XDG
   # location, so `mkcert -install` can never find it. Import the CA directly
-  # into every Firefox profile's NSS database instead.
+  # into every Firefox profile's NSS database instead. Same for step-ca's
+  # root (*.kepler.lan etc.), and Chrome's ~/.pki/nssdb, since neither
+  # browser reads the system store on Linux.
   home.activation.mkcertFirefoxNss = lib.hm.dag.entryAfter ["writeBoundary"] ''
-    for db in "$HOME"/.config/mozilla/firefox/*/cert9.db; do
+    for db in "$HOME"/.config/mozilla/firefox/*/cert9.db "$HOME"/.pki/nssdb/cert9.db; do
       [ -e "$db" ] || continue
       profile="$(dirname "$db")"
-      $VERBOSE_ECHO "Trusting mkcert root CA in Firefox profile: $profile"
+      $VERBOSE_ECHO "Trusting local root CAs in NSS db: $profile"
       $DRY_RUN_CMD ${pkgs.nss.tools}/bin/certutil -A \
         -d "sql:$profile" -t "C,," -n "mkcert dev CA (sxsw)" \
         -i ${../../nixos/security/ssl/certs/rootCA.pem}
+      $DRY_RUN_CMD ${pkgs.nss.tools}/bin/certutil -A \
+        -d "sql:$profile" -t "C,," -n "Planck Home Lab CA" \
+        -i ${../../nixos/security/ssl/certs/step-ca-root.pem}
     done
   '';
 
