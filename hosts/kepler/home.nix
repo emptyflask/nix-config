@@ -129,6 +129,7 @@ in {
       obsidian # note taking
       pandoc # document converter
       pavucontrol
+      photocraft # upstream AppImage, see pkgs/photocraft
       postman
       proton-pass
       proton-vpn
