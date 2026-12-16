@@ -36,7 +36,7 @@
     # Electron 43.8.3 breaks Obsidian's renderer (webFrame "Cannot read
     # properties of undefined (reading 'defineProperty')" -> blank window);
     # 43.7.11 and 44.x are fine. Drop once nixpkgs' electron_43 is fixed.
-    obsidian = prev.obsidian.override {electron = final.electron_44;};
+    # obsidian = prev.obsidian.override {electron = final.electron_44;};
 
     postman = prev.postman.overrideAttrs (old: rec {
       version = "20230716100528";

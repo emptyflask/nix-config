@@ -1,8 +1,6 @@
 {...}: {
   boot.blacklistedKernelModules = ["nouveau"];
 
-  hardware.bluetooth.enable = false;
-
   powerManagement = {
     enable = true;
     powertop.enable = true;

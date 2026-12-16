@@ -8,8 +8,8 @@
 in {
   services.adguardhome = {
     enable = true;
-    port = 8080;
     settings = {
+      http.address = "0.0.0.0:8080";
       dns = {
         bind_hosts = ["0.0.0.0"];
         port = 53;
