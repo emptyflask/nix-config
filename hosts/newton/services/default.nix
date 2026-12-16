@@ -3,7 +3,7 @@
     ../../../nixos/services/adguardhome.nix
     ./caddy.nix
     ./hermes.nix
-    ./hister.nix
+    ./nogon.nix
     ./livesync.nix
     ./paperless.nix
     ./restic.nix

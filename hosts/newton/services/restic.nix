@@ -13,7 +13,7 @@
     "/var/lib/hass"
     "/var/lib/hermes"
     "/var/lib/hermes-webui"
-    "/var/lib/hister"
+    "/var/lib/hister" # nogon keeps the legacy dir while stateVersion < 27.11
     "/var/lib/livesync"
     "/var/lib/navidrome"
     "/var/lib/paperless"

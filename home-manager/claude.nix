@@ -149,7 +149,7 @@ in {
           "**Source control**: The trusted repo (github.com:emptyflask/nix-config.git) and its remote(s) only (no additional orgs configured)"
           "**Trusted internal domains**: None configured"
           "**Trusted cloud buckets**: None configured"
-          "**Key internal services**: hister.newton.lan (contacted host in this project's transcripts, likely a local/personal infra host)"
+          "**Key internal services**: nogon.newton.lan (contacted host in this project's transcripts, likely a local/personal infra host)"
           "**Internal package registry**: None configured"
           "**Sensitive data locations & audiences**: secrets.nix (agenix-encrypted secrets), home-manager/xmonad/.envrc — share only with audiences cleared at the [named+specifics] bar"
           "**Data retention / declassification**: None configured"

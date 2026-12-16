@@ -14,7 +14,7 @@ in {
   "couchdb-admin-pass.age".publicKeys = [hosts.newton jon];
   "hermes-webui.env.age".publicKeys = [hosts.newton jon];
   "hermes.env.age".publicKeys = [hosts.newton jon];
-  "hister.env.age".publicKeys = [hosts.newton jon];
+  "nogon.env.age".publicKeys = [hosts.newton jon];
   "immich-db-password.age".publicKeys = [hosts.kepler jon];
   "kepler-tls-key.age".publicKeys = [hosts.kepler jon];
   "protonvpn-arrs.age".publicKeys = [hosts.kepler jon];

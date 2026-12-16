@@ -11,7 +11,7 @@
 
 kepler runs Jellyfin, Immich, and Postgres for itself, at least until I have a
 NAS capable of doing it. newton runs the rest of the homelab: Paperless,
-Hermes, Navidrome, Hister, AdGuard, Audiobookshelf. planck is mostly step-ca
+Hermes, Navidrome, Nogon, AdGuard, Audiobookshelf. planck is mostly step-ca
 (acting as the LAN's internal CA) and a secondary AdGuard. gaudi is just
 home-manager plus a handful of darwin system defaults.
 

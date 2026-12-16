@@ -1,15 +1,15 @@
 {config, ...}: {
-  age.secrets.hister-env = {
-    file = ../../../secrets/hister.env.age;
-    owner = "hister";
-    group = "hister";
+  age.secrets.nogon-env = {
+    file = ../../../secrets/nogon.env.age;
+    owner = config.services.nogon.user;
+    group = config.services.nogon.group;
   };
 
-  services.hister = {
+  services.nogon = {
     enable = true;
-    environmentFile = config.age.secrets.hister-env.path;
+    environmentFile = config.age.secrets.nogon-env.path;
     settings = {
-      server.base_url = "https://hister.newton.lan";
+      server.base_url = "https://nogon.newton.lan";
       semantic_search = {
         enable = true;
         embedding_endpoint = "https://openrouter.ai/api/v1/embeddings";
