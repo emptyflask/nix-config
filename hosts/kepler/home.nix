@@ -162,12 +162,12 @@ in {
       # unityhub
       # lutris
       # minigalaxy
-      wine
-      winetricks
+      # wine
+      # winetricks
 
       # graphics / print
       # adobe-reader
-      affinity-v3 # Affinity Photo/Designer/Publisher, via Wine (github:mrshmllow/affinity-nix)
+      # affinity-v3 # Affinity Photo/Designer/Publisher, via Wine (github:mrshmllow/affinity-nix)
       # blender
       # darktable
       ffmpegthumbnailer
