@@ -7,7 +7,7 @@
     ACK_COLOR_MATCH = "red";
     EDITOR = "nvim";
     LESS = "-F -R -M -i";
-    LESSOPEN = "| ${pkgs.sourceHighlight}/bin/src-hilite-lesspipe.sh %s";
+    LESSOPEN = "| ${pkgs.source-highlight}/bin/src-hilite-lesspipe.sh %s";
     MANPAGER = "nvim +Man!";
     PAGER = "${pkgs.less}/bin/less";
 

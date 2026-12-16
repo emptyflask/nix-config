@@ -258,7 +258,7 @@ in {
       lazydocker
       nixfmt # format nix
       shellcheck # shell script analyzer
-      sourceHighlight
+      source-highlight
       strace # system call trace
       tig # git tui frontend
       uncrustify # format c/c++/c#/java/etc
